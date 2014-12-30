@@ -2,7 +2,7 @@
 
 This reference is structured according to the URL structure, as below.
 
-1. API Basics  
+1. [[API Basics|API Basics]]  
     1.1. Request Format and Responses  
     1.2. HTTP Headers  
     1.3 JSON Basics  
