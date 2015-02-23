@@ -11,4 +11,4 @@ This reference is structured according to the URL structure, as below.
 2. Server  
     2.1. /  
     2.2. /_system  
-    2.3. /_stats  
+    2.3. [[/_stats|Statistics API]]  
