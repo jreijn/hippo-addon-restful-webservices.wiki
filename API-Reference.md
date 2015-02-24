@@ -9,8 +9,9 @@ This reference is structured according to the URL structure, as below.
     1.4 HTTP Status Codes
 
 2. Server  
-    2.1. /
-    2.2. [[/_system|System API]]  
-    2.3. [[/_stats|Statistics API]]
-    2.4. [[/nodes|Nodes API]]
-    2.5  [[/properties|Properties API]]
+    2.1. /  
+    2.2. [[/_system|System API]]    
+    2.3. [[/_stats|Statistics API]]  
+    2.4. [[/nodes|Nodes API]]  
+    2.5. [[/properties|Properties API]]  
+
