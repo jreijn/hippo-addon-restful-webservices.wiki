@@ -4,11 +4,11 @@ This reference is structured according to the URL structure, as below.
 
 1. [[API Basics|API Basics]]  
     1.1. Request Format and Responses  
-    1.2. HTTP Headers  
+    1.2. [[HTTP Headers|HTTP Headers]]  
     1.3 JSON Basics  
-    1.4 HTTP Status Codes  
+    1.4 HTTP Status Codes
 
 2. Server  
     2.1. /  
-    2.2. /_system  
+    2.2. [[/_system|System API]]  
     2.3. [[/_stats|Statistics API]]  
