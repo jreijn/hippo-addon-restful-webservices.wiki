@@ -130,6 +130,66 @@ Date:Tue, 24 Feb 2015 10:26:53 GMT
 Location:http://localhost:8080/cms/rest/api/nodes/test
 ```
 
+#### **PUT** `/nodes{path:.*}`
+Updates a node and it's properties
+
+###### Path parameters
+
+<table border="1">
+    <tr>
+        <th>Parameter</th>
+        <th>Required</th>
+        <th>Description</th>
+        <th>Data Type</th>
+    </tr>
+    <tr>
+        <th>path</th>
+        <td>true</td>
+        <td>Path of the node to which to update e.g. &#39;/content/documents/test&#39;</td>
+        <td>string</td>
+    </tr>
+</table>
+
+###### Request body
+
+<table border="1">
+    <tr>
+        <th>Parameter</th>
+        <th>Required</th>
+        <th>Description</th>
+        <th>Data Type</th>
+    </tr>
+    <tr>
+        <th>body</th>
+        <td>false</td>
+        <td></td>
+        <td><a href="#node">node</a></td>
+    </tr>
+</table>
+
+###### Request
+```
+PUT /nodes/test
+Accept: application/json
+Host: localhost:8080
+```
+##### Request payload
+``` json
+{
+  "name": "test",
+  "primaryType": "nt:unstructured"
+}
+```
+
+###### Response
+```
+Status Code:204 No Content
+Access-Control-Allow-Credentials:false
+Access-Control-Allow-Origin:*
+Content-Length:0
+Date:Tue, 24 Feb 2015 10:26:53 GMT
+```
+
 ## <a name="node">node</a>
 
 <table border="1">
