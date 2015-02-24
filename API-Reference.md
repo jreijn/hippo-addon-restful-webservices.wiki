@@ -8,7 +8,7 @@ This reference is structured according to the URL structure, as below.
     1.1. Request Format and Responses  
     1.2. [[HTTP Headers|HTTP Headers]]  
     1.3 JSON Basics  
-    1.4 HTTP Status Codes
+    1.4 HTTP Status Codes  
     1.5 Authentication
 
 2. Server  
