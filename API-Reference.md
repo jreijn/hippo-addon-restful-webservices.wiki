@@ -1,5 +1,7 @@
 # API Reference
 
+The API reference is a work in progress. Be patient while we update the documentation.
+
 This reference is structured according to the URL structure, as below.
 
 1. [[API Basics|API Basics]]  
@@ -7,6 +9,7 @@ This reference is structured according to the URL structure, as below.
     1.2. [[HTTP Headers|HTTP Headers]]  
     1.3 JSON Basics  
     1.4 HTTP Status Codes
+    1.5 Authentication
 
 2. Server  
     2.1. /  
