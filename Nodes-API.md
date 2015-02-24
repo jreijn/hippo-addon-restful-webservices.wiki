@@ -131,7 +131,7 @@ Location:http://localhost:8080/cms/rest/api/nodes/test
 ```
 
 #### **PUT** `/nodes{path:.*}`
-Updates a node and it's properties
+Updates a node and it's properties. To update a node you need to provide the entire entity. The entity will be replaced with the  provided data. Be careful in case you want to update entire node structures, because the UUIDs will be  regenerated.
 
 ###### Path parameters
 
@@ -189,6 +189,36 @@ Access-Control-Allow-Origin:*
 Content-Length:0
 Date:Tue, 24 Feb 2015 10:26:53 GMT
 ```
+
+#### **DELETE** `/nodes{path:.*}`
+Deletes a node (and child-nodes)
+
+###### Path parameters
+
+<table border="1">
+    <tr>
+        <th>Parameter</th>
+        <th>Required</th>
+        <th>Description</th>
+        <th>Data Type</th>
+    </tr>
+    <tr>
+        <th>path</th>
+        <td>true</td>
+        <td>Path of the node to delete e.g. &#39;/content/documents/&#39;</td>
+        <td>string</td>
+    </tr>
+</table>
+
+###### Response
+```
+Status Code:204 No Content
+Access-Control-Allow-Credentials:false
+Access-Control-Allow-Origin:*
+Content-Length:0
+Date:Tue, 24 Feb 2015 10:26:53 GMT
+```
+
 
 ## <a name="node">node</a>
 
