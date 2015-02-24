@@ -145,7 +145,7 @@ Vary: Accept-Encoding
       }
     }
   ],
-  "hits": 81,
+  "hits": 2,
   "took": 3
 }
 ```
