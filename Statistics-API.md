@@ -154,45 +154,78 @@ Host: localhost:8080
                 0
             ]
         }
-    }, ..
+    }
 ]
 ```
 
 - - -
 #### **GET** `/_stats/queries/popular`
-##### getPopularQueries 
 
-Displays the most popular queries
-Query stats collection needs to be enabled
+Displays the most popular queries. To see these statistics the Query statistic collection needs to be enabled.
+This can be done by setting the **-Dorg.apache.jackrabbit.api.stats.ALL=true** system parameter.
 
-###### URL
-http://host:port/cms/rest/api/_stats/queries/popular
-###### Parameters
+###### Example request
+```
+GET /_stats/queries/popular
+Accept: application/json
+Host: localhost:8080
+```
 
-###### Response
-[](#)
+###### Example response
 
-
-###### Errors
-| Status Code | Reason      | Response Model |
-|-------------|-------------|----------------|
-
+``` json
+[
+    {
+        "creationTime": "Tue Feb 24 10:14:05 CET 2015", 
+        "duration": 1, 
+        "language": "sql", 
+        "occurrenceCount": 2, 
+        "position": 1, 
+        "statement": "SELECT * FROM hipposys:authrole WHERE jcr:path LIKE '/hippo:configuration/hippo:domains/%' AND hipposys:groups = 'everybody'"
+    }, 
+    {
+        "creationTime": "Tue Feb 24 10:12:37 CET 2015", 
+        "duration": 165, 
+        "language": "sql", 
+        "occurrenceCount": 1, 
+        "position": 2, 
+        "statement": "SELECT * FROM hipposys:initializeitem WHERE jcr:path = '/hippo:configuration/hippo:initialize/%' AND (hippo:timestamp IS NULL OR hippo:timestamp < 1424769155576)"
+    }
+]
+```
 
 - - -
 #### **GET** `/_stats/queries/slow`
-##### getSlowQueries 
 
-Displays the slowest queries
-Query stats collection needs to be enabled
+Displays the slowest queries. To see these statistics the Query statistic collection needs to be enabled.
+This can be done by setting the **-Dorg.apache.jackrabbit.api.stats.ALL=true** system parameter.
 
-###### URL
-http://host:port/cms/rest/api/_stats/queries/slow
-###### Parameters
+###### Example request
+```
+GET /_stats/queries/slow
+Accept: application/json
+Host: localhost:8080
+```
 
-###### Response
-[](#)
+###### Example response
 
-
-###### Errors
-| Status Code | Reason      | Response Model |
-|-------------|-------------|----------------|
+``` json
+[
+    {
+        "creationTime": "Tue Feb 24 10:12:37 CET 2015", 
+        "duration": 165, 
+        "language": "sql", 
+        "occurrenceCount": 1, 
+        "position": 1, 
+        "statement": "SELECT * FROM hipposys:initializeitem WHERE jcr:path = '/hippo:configuration/hippo:initialize/%' AND (hippo:timestamp IS NULL OR hippo:timestamp < 1424769155576)"
+    }, 
+    {
+        "creationTime": "Tue Feb 24 10:12:37 CET 2015", 
+        "duration": 144, 
+        "language": "sql", 
+        "occurrenceCount": 1, 
+        "position": 2, 
+        "statement": "SELECT * FROM hipposys:initializeitem WHERE jcr:path = '/hippo:configuration/hippo:initialize/%' AND hippo:status = 'pending' ORDER BY hippo:sequence ASC"
+    }
+]
+```
